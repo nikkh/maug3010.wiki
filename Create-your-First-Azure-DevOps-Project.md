@@ -58,6 +58,6 @@ Once the deployment completes you should see confirmation:
 
 ![deployment complete](https://github.com/nikkh/maug3010/blob/master/images/deployment-complete.jpg)
 
-[[What did the DevOps project create? | What-did-the-devops-project-create]]
+[[What did the DevOps project create? | What-did-the-devops-project-create%3F]]
 
 
