@@ -1,4 +1,4 @@
-# Welcome to the maug3010 wiki!
+# Midlands Azure User Group #5 - DevOps Special
 
 This site will help attendees of the Midlands Azure User Group to get started with Azure DevOps.
 
