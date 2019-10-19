@@ -2,14 +2,14 @@ So your DevOps project deployment completed successfully - but what actually hap
 
 Quite a lot actually:
 
-### A DevOps project in you organisation in Azure DevOps
-### A Git Repository in your project
-### A build pipeline in your project
-### A release pipeline in your project
-### A Sample Web Application
-### Infrastructure as Code (ARM Templates) to deploy the required Azure Services
-### A Commit to place the Sample Application and IAC in the Git repository in Azure Repos
-### A build and a release
+* A DevOps project in you organisation in Azure DevOps
+* A Git Repository in your project
+* A build pipeline in your project
+* A release pipeline in your project
+* A Sample Web Application
+* Infrastructure as Code (ARM Templates) to deploy the required Azure Services
+* A Commit to place the Sample Application and IAC in the Git repository in Azure Repos
+* A build and a release
 
 The initial commit triggered the [[Build Pipeline to create a build | build-pipeline]]. When the build completed, it triggered the [[Release Pipeline to create a Release | release-pipeline]].  Take a look at those links shortly.
 
@@ -28,4 +28,6 @@ There is a fully fledged project in Azure DevOps:
 And, of course, a running application:
 
 ![running application](https://github.com/nikkh/maug3010/blob/master/images/running-application.jpg)
+
+The application endpoint is shown on the devops project summary page in azure - it will be of the format https://your-project-name.azurewebsites.net.
 
