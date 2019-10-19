@@ -9,5 +9,6 @@ If you don't already have access, you can do this by [[Creating a free 30-day Az
 The rest of this tutorial shows you how to create a new Azure DevOps project and then progressively explore the project in a series of simple steps:
 
 1. [[Create your First Azure DevOps Project | Create-your-First-Azure-DevOps-Project]]
+2. [[Change the Sample ApplicationHhome page | Change-Application-Home-page]]
 
 
