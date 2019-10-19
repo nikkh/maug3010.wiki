@@ -2,7 +2,7 @@
 
 This site will help attendees of the Midlands Azure User Group to get started with Azure DevOps. During the session we will take a look at [Azure DevOps Projects](https://azure.microsoft.com/en-us/features/devops-projects/).  With DevOps Projects, start running your application on any Azure service in just three steps — simply select an application language, a runtime, and an Azure service.
 
-Some of you will already have access to a Azure via a work or personal Azure Subscription of some kind. If you do, then you can move straight on to [[Create your first Azure DevOps project | create-first-project]]
+Some of you will already have access to a Azure via a work or personal Azure Subscription of some kind. If you do, then  you can move straight on to [[Create your First Azure DevOps Project | create-first-project]]
 
 If you don't already have access, you can do this by [[Creating a free 30-day Azure trial | free-trial]]. If you have any problems with this please [contact me on LinkedIn](https://www.linkedin.com/in/nickhill/).
 
