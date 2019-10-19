@@ -6,4 +6,11 @@ You can use DevOps Projects to:
 * View and understand how to properly set up a CI/CD pipeline
 * Further customize the release pipelines based on your specific scenarios
 
-Let's get started.  If you need to [[Create a free 30-day Azure trial | Create-a-free-trial-subscription]]
+Let's get started.  If you need to [[Create a free 30-day Azure trial | Create-a-free-trial-subscription]] first.
+
+### Log on to the Azure Portal
+It's probably best to use an InPrivate or Incognito window in your browser.  Navigate to <https://portal.azure.com>
+You will be asked to logon. You can use your usual credentials, or the ones you just created specifically for the free trial.
+
+
+
