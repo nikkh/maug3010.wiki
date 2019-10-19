@@ -10,5 +10,6 @@ The rest of this tutorial shows you how to create a new Azure DevOps project and
 
 1. [[Create your First Azure DevOps Project | Create-your-First-Azure-DevOps-Project]]
 2. [[Change the Sample ApplicationHhome page | Change-Application-Home-page]]
+3. [[Simulate a break in the build | simulate a break in the build]].
 
 
