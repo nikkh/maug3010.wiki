@@ -26,6 +26,8 @@ Click on the DevOps Projects menu option. This shows the DevOps projects blade:
 
 ![devops projects blade](https://github.com/nikkh/maug3010/blob/master/images/devops-projects-blade.jpg)
 
+### Create your first project
+
 Click Add.  This opens the wizard to create a new project:
 
 ![wizard choose technology](https://github.com/nikkh/maug3010/blob/master/images/wizard-choose-technology.jpg)
@@ -44,7 +46,18 @@ Now choose an Azure service to host your application.  Beware that if you are us
 
 This screen should be prefilled.  You need to choose a project name.  (This name will also be used in the url of the application that is deployed, so it will need to be unique.  Use something like MAUG-YourName-4randomnumbers).
 
-The DevOps Organisation dropdown will contains all organisations that you are authorised to use. If you have set up a trial it should be preselected with the one you created.  
+The DevOps Organisation dropdown will contains all organisations that you are authorised to use. If you have set up a trial it should be preselected with the one you created.  Note the advanced options: this lets you start to customise your project - but we wont worry about that for now.  Click Done.
 
+Your selections will be validated.  If validation is successful, an Azure Deployment will be submitted:
+
+![deployment overview](https://github.com/nikkh/maug3010/blob/master/images/deployment-overview.jpg)
+
+You can wait until the deployment completes (5 minutes or so) or [[return to your deployment later | return-deployment-later]].
+
+Once the deployment completes you should see confirmation:
+
+![deployment complete](https://github.com/nikkh/maug3010/blob/master/images/deployment-complete.jpg)
+
+[[What did the DevOps project create? | what-did-the-devops-project-create]]
 
 
