@@ -31,3 +31,4 @@ And, of course, a running application:
 
 The application endpoint is shown on the devops project summary page in azure - it will be of the format https://your-project-name.azurewebsites.net.
 
+Next step is to [[change the sample application home page | change-home-page]]
