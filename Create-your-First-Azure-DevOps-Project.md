@@ -1,0 +1,9 @@
+[Azure DevOps Projects](https://docs.microsoft.com/en-us/azure/devops-project/overview#why-should-i-use-devops-projects) does all the work for the initial configuration of a DevOps pipeline including everything from setting up the initial Git repository, configuring the CI/CD pipeline, creating an Application Insights resource for monitoring, and providing a single view of the entire solution with the creation of a DevOps Projects dashboard in the Azure portal.
+
+You can use DevOps Projects to:
+* Quickly deploy your application to Azure
+* Automate the setup of a CI/CD pipeline
+* View and understand how to properly set up a CI/CD pipeline
+* Further customize the release pipelines based on your specific scenarios
+
+Let's get started.  Instructions for Creating a Free Trial are here.
