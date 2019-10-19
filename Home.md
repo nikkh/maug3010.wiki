@@ -6,7 +6,7 @@ If you don't already have access, you can do this by [[Creating a free 30-day Az
 
 **The free trial requires you to put in your credit card details - but you wont be charged unless you activate the full subscription when asked near the end of the trial**.
 
-The rest of this tutorial shows you how to create a new Azure DevOps project and then progressively explore the project in a series of simple steps:
+This tutorial shows you how to create a new Azure DevOps project and then progressively explore the project in a series of simple steps:
 
 1. [[Create your First Azure DevOps Project | Create-your-First-Azure-DevOps-Project]]
 2. [[Change the Sample Application home page | Change-Application-Home-page]]
