@@ -6,4 +6,4 @@ You can use DevOps Projects to:
 * View and understand how to properly set up a CI/CD pipeline
 * Further customize the release pipelines based on your specific scenarios
 
-Let's get started.  Instructions for Creating a Free Trial are here.
+Let's get started.  Instructions for Creating a Free Trial are [here | free-trial]]
