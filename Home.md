@@ -1,10 +1,11 @@
 # Midlands Azure User Group #5 - DevOps Special
 
-This site will help attendees of the Midlands Azure User Group to get started with Azure DevOps.
+This site will help attendees of the Midlands Azure User Group to get started with Azure DevOps. During the session we will take a look at [Azure DevOps Projects](https://azure.microsoft.com/en-us/features/devops-projects/).  With DevOps Projects, start running your application on any Azure service in just three steps — simply select an application language, a runtime, and an Azure service.
 
-If you don't already have access to Azure and Azure DevOps, you can do this with by [[Creating a free Azure trial | free-trial]]
+Some of you will already have access to a Azure via a work or personal Azure Subscription of some kind. If you do, then you can move straight on to [[Create your first Azure DevOps project | create-first-project]]
 
-Otherwise move straight to [[Create your first Azure DevOps project | create-first-project]]
+If you don't already have access, you can do this by [[Creating a free 30-day Azure trial | free-trial]]. If you have any problems with this please [contact me on LinkedIn](https://www.linkedin.com/in/nickhill/).
 
-If you have any problems with this please [contact me on LinkedIn](https://www.linkedin.com/in/nickhill/)
+**The free trial requires you to put in your credit card details - but you wont be charged unless you activate the full subscription when asked near the end of the trial**.
+
 
