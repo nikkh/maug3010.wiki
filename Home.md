@@ -4,7 +4,7 @@ This site will help attendees of the Midlands Azure User Group to get started wi
 
 Some of you will already have access to a Azure via a work or personal Azure Subscription of some kind. If you do, then  you can move straight on to [[Create your First Azure DevOps Project | create-first-project]]
 
-If you don't already have access, you can do this by [[Creating a free 30-day Azure trial | free-trial]]. If you have any problems with this please [contact me on LinkedIn](https://www.linkedin.com/in/nickhill/).
+If you don't already have access, you can do this by [[Creating a free 30-day Azure trial | Create-a-free-trial-subcription]]. If you have any problems with this please [contact me on LinkedIn](https://www.linkedin.com/in/nickhill/).
 
 **The free trial requires you to put in your credit card details - but you wont be charged unless you activate the full subscription when asked near the end of the trial**.
 
