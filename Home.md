@@ -13,4 +13,13 @@ This tutorial shows you how to create a new Azure DevOps project and then progre
 3. [[Simulate a break in the build | simulate a break in the build]]
 4. [[Extend your build pipeline with SonarCloud | extend-with-sonarcloud]]
 
+I hope that this simple tutorial will help you to get started quickly with Azure DevOps.  From here its a simple matter to move forward in a number of ways:
+
+* Create a new project to deploy a Java Application on Kubernetes
+* Evolve this project to add additional build and release tasks (e.g. automated penetration test using z-attack proxy)
+* Develop a blue/green or canary deployment pipeline
+* Incorporate monitoring of a canary deployment to determine whether to roll it back.
+
+The sky really is the limit.
+
 
