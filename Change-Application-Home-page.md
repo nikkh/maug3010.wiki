@@ -40,7 +40,7 @@ When your release has finished you can look at the new version of your home page
 
 ![Home Page Version 2](https://github.com/nikkh/maug3010/blob/master/images/home-page-v2.jpg)
 
-[[Home | .]]
+[[home | .]]
 
 
 
