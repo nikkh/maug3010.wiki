@@ -23,6 +23,9 @@ Then click commit.  Accept the default values on the confirm commit dialog that 
 
 ![build in progress](https://github.com/nikkh/maug3010/blob/master/images/build-error-build-in-progress.jpg)
 
+After a while (mine took 1m 35s), your build should fail.
+
+![build failed](https://github.com/nikkh/maug3010/blob/master/images/build-error-test-failure.png)
 
 
 [[home | .]]
