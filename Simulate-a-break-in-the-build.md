@@ -7,5 +7,6 @@ First navigate to your pipeline, then click Edit at the top right of the screen:
 One the next screen, select the options tab above the list of build steps:
 
 ![Edit build pipeline options](https://github.com/nikkh/maug3010/blob/master/images/build-error-edit-pipeline-options.jpg)
+Select the option to create a work item on build failure.  For work item type - choose bug.
 
 [[home | .]]
