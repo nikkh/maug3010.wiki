@@ -27,5 +27,13 @@ After a while (mine took 1m 35s), your build should fail.
 
 ![build failed](https://github.com/nikkh/maug3010/blob/master/images/build-error-test-failure.png)
 
+Click on the line where the failure occurred:
+
+![build failed detail](https://github.com/nikkh/maug3010/blob/master/images/build-error-test-failure-detailed.png)
+
+Close that window and click on the build summary:
+
+![build failed detail](https://github.com/nikkh/maug3010/blob/master/images/build-error-test-failure-summary.png)
+
 
 [[home | .]]
