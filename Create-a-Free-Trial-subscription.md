@@ -10,9 +10,18 @@ Navigate to <https://dev.azure.com> and choose 'start free'.  If prompted login 
 
 ![empty devops organisation](https://github.com/nikkh/maug3010/blob/master/images/empty-devops-org.jpg)
 
-You don't need to create a project just yet.
+You don't need to create a project just yet. Navigate to <https://azure.microsoft.com/account/free>.  Click 'Start for free'. (If asked to login, use the user you created above).
 
-Navigate to <https://azure.microsoft.com/account/free>
+Fill in the registration pages.  This is where you will need to provide credit card details (see above).
+
+![free azure registration](https://github.com/nikkh/maug3010/blob/master/images/empty-devops-org.jpg)
+
+Once you have successfully signed up you can now navigate to the Azure Portal <https://portal.azure.com>.  (If asked to login, use the user you created above). You may be asked to take a tour, or look at Advisor recommendations.  You can select to do that later. That's it.  You are now ready to carry on with the rest of this tutorial!
+
+[[home | .]]
+
+
+
 
 
 
