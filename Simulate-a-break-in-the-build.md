@@ -9,7 +9,10 @@ One the next screen, select the options tab above the list of build steps:
 ![Edit build pipeline options](https://github.com/nikkh/maug3010/blob/master/images/build-error-edit-pipeline-options.jpg)
 Select the option to create a work item on build failure.  For work item type - choose bug. Save the pipeline (but don't queue)
 
-Next select Repos in the left-navigation menu.  Then browse to Project/Application/aspnet-core-dotnet-core.UnitTests/SampleUnitTests.cs.  Click edit:
+Next select Repos in the left-navigation menu.  Then browse to Project/Application/aspnet-core-dotnet-core.UnitTests/SampleUnitTests.cs.  Click edit, then replace the line:
+` Assert.AreEqual("Index", actual: model.DoTest());`
+with
+` Assert.AreNotEqual("Index", actual: model.DoTest());`
 
 ![Edit Unit Tests](https://github.com/nikkh/maug3010/blob/master/images/build-error-edit-unit-test.jpg)
 
