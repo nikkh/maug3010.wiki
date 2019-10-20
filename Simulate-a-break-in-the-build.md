@@ -1,1 +1,7 @@
+If there is a problem with the build process, we want to fail the build (and also prevent Azure DevOps from moving to the release pipeline.  In order to see this in action we'll configure the build to create a work item of type bug when it fails, then we'll amend the unit test code to force a unit test failure and examine the behaviour.  Finally we'll fix the bug and allow the solution to be deployed again.
+
+First navigate to your pipeline, then click Edit at the top right of the screen:
+
+
+
 [[home | .]]
