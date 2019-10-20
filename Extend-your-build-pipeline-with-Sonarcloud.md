@@ -4,6 +4,12 @@ It's a pretty simple matter to add SonarCloud analysis to you fledgling DevOps p
 
 > Note: SonarCloud online service can be started for free, but you cant use a Microsoft Account, you'll have to use an Azure Active Directory Account to register on SonarCloud.  Once SonarCloud is configured you will generate a token for access from Azure DevOps, which means you wont have problems running your DevOps with a Microsoft account and sonarcloud with a Work or School account (that's actually what I did here).
 
-**TO BE COMPLETED**
+Navigate to <https://sonarcloud.io/about> and click 'Log In'.  Select Azure DevOps.  This is where you will need to log in with a work or school account. I'm using my microsoft.com email address you could use a work address, or a personal office 365 account. Grant access to your account if an OAuth permissions dialog appears.
+
+When I registered I got a permissions error, but when I refreshed the screen I now have an empty sonarcloud account:
+
+![empty sonarcloud account](https://github.com/nikkh/maug3010/blob/master/images/sonarcloud-empty-account.jpg
+)
+*TO BE COMPLETED**
 
 [[home | .]]
