@@ -2,6 +2,7 @@ If there is a problem with the build process, we want to fail the build (and als
 
 First navigate to your pipeline, then click Edit at the top right of the screen:
 
+![Edit build pipeline](https://github.com/nikkh/maug3010/blob/master/images/build-error-navigate-pipeline-edit.jpg)
 
 
 [[home | .]]
