@@ -15,6 +15,10 @@ Click on the account icon (in this case its the green square in the top right of
 
 ![generate sonarcloud token](https://github.com/nikkh/maug3010/blob/master/images/sonarcloud-token-generate.jpg)
 
+> make a note of your token - you wont be able to see it again
+
+
+
 **TO BE COMPLETED**
 
 [[home | .]]
