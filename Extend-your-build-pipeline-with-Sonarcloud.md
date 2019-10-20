@@ -10,6 +10,11 @@ When I registered I got a permissions error, but when I refreshed the screen I n
 
 ![empty sonarcloud account](https://github.com/nikkh/maug3010/blob/master/images/sonarcloud-empty-account.jpg
 )
-*TO BE COMPLETED**
+
+Click on the account icon (in this case its the green square in the top right of the screen).  Choose 'my account' -> security -> enter a token name (maug-devops?) and generate:
+
+![generate sonarcloud token](https://github.com/nikkh/maug3010/blob/master/images/sonarcloud-token-generate.jpg)
+
+**TO BE COMPLETED**
 
 [[home | .]]
