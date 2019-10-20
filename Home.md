@@ -11,7 +11,7 @@ This tutorial shows you how to create a new Azure DevOps project and then progre
 1. [[Create your First Azure DevOps Project | Create-your-First-Azure-DevOps-Project]]
 2. [[Change the Sample Application home page | Change-Application-Home-page]]
 3. [[Simulate a break in the build | simulate a break in the build]]
-4. [[Extend your build pipeline with SonarCloud | Extend-with-Sonarcloud]]
+4. [[Extend your build pipeline with SonarCloud | Extend-your-build-pipeline-with-Sonarcloud]]
 
 I hope that this simple tutorial will help you to get started quickly with Azure DevOps.  From here its a simple matter to move forward in a number of ways:
 
