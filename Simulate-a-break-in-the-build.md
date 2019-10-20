@@ -61,7 +61,7 @@ Navigate to pipelines, builds and examine the newly create build that should now
 
 Click on the build and watch its progress.  When its finished click on the summary.  
 
-![error fixed](https://github.com/nikkh/maug3010/blob/master/images/build-error-fixed summary.jpg)
+![error fixed](https://github.com/nikkh/maug3010/blob/master/images/build-error-fixed-summary.jpg)
 
 
 
