@@ -10,11 +10,18 @@ One the next screen, select the options tab above the list of build steps:
 Select the option to create a work item on build failure.  For work item type - choose bug. Save the pipeline (but don't queue)
 
 Next select Repos in the left-navigation menu.  Then browse to Project/Application/aspnet-core-dotnet-core.UnitTests/SampleUnitTests.cs.  Click edit, then replace the line:
+
 ` Assert.AreEqual("Index", actual: model.DoTest());`
+
 with
+
 ` Assert.AreNotEqual("Index", actual: model.DoTest());`
 
 ![Edit Unit Tests](https://github.com/nikkh/maug3010/blob/master/images/build-error-edit-unit-test.jpg)
+
+Then click commit.  Accept the default values on the confirm commit dialog that is displayed.  This commit will kick off a build. Navigate to your pipeline and you will see the build in progress:
+
+![build in progress](https://github.com/nikkh/maug3010/blob/master/images/build-error-build-in-progress.jpg)
 
 
 
