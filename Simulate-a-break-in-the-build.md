@@ -31,9 +31,23 @@ Click on the line where the failure occurred:
 
 ![build failed detail](https://github.com/nikkh/maug3010/blob/master/images/build-error-test-failure-detailed.png)
 
-Close that window and click on the build summary:
+Close that window and click on the tests tab.  You can see a summary of tests, and for those that failed you can drill-down to the detailed reasons why.:
 
 ![build failed detail](https://github.com/nikkh/maug3010/blob/master/images/build-error-test-failure-summary.png)
+
+Now it's time to fix our error.  Navigate back to repos and find the file we changed before.  Browse to Project/Application/aspnet-core-dotnet-core.UnitTests/SampleUnitTests.cs.  Click edit, then replace the line:
+
+` Assert.AreNotEqual("Index", actual: model.DoTest());`
+
+with
+
+` Assert.AreEqual("Index", actual: model.DoTest());` 
+
+![build failed detail](https://github.com/nikkh/maug3010/blob/master/images/build-error-fix-bug.jpg)
+
+Click commit.  The commit confirmation dialog is displayed:
+
+![commit confirmation dialog](https://github.com/nikkh/maug3010/blob/master/images/build-error-bug-fix-commit.jpg)
 
 
 [[home | .]]
