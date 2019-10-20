@@ -4,5 +4,8 @@ First navigate to your pipeline, then click Edit at the top right of the screen:
 
 ![Edit build pipeline](https://github.com/nikkh/maug3010/blob/master/images/build-error-navigate-pipeline-edit.jpg)
 
+One the next screen, select the options tab above the list of build steps:
+
+![Edit build pipeline options](https://github.com/nikkh/maug3010/blob/master/images/build-error-edit-pipeline-options.jpg)
 
 [[home | .]]
