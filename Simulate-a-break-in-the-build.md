@@ -35,7 +35,11 @@ Close that window and click on the tests tab.  You can see a summary of tests, a
 
 ![build failed detail](https://github.com/nikkh/maug3010/blob/master/images/build-error-test-failure-summary.png)
 
-Now it's time to fix our error.  Navigate back to repos and find the file we changed before.  Browse to Project/Application/aspnet-core-dotnet-core.UnitTests/SampleUnitTests.cs.  Click edit, then replace the line:
+Navigate to Work Items in the left navigation menu.  You will be able to see a work item of type 'bug' that was created automatically when the build failed.
+
+![build failed detail](https://github.com/nikkh/maug3010/blob/master/images/build-error-failed-work-item.jpg)
+
+Now it's time to fix our bug.  Navigate back to repos and find the file we changed before.  Browse to Project/Application/aspnet-core-dotnet-core.UnitTests/SampleUnitTests.cs.  Click edit, then replace the line:
 
 ` Assert.AreNotEqual("Index", actual: model.DoTest());`
 
@@ -48,6 +52,17 @@ with
 Click commit.  The commit confirmation dialog is displayed:
 
 ![commit confirmation dialog](https://github.com/nikkh/maug3010/blob/master/images/build-error-bug-fix-commit.jpg)
+
+You can select the work item that your change addresses in the 'work items to link' dropdown. We will fix the bug raised when we deliberately broke the build. Click commit. This kicks off another build.
+
+Navigate to pipelines, builds and examine the newly create build that should now be running (you may catch a glimpse of it in the queued state, but it should run shortly).
+
+![builds list](https://github.com/nikkh/maug3010/blob/master/images/build-error-build-in-progress.jpg)
+
+Click on the build and watch its progress.  When its finished click on the summary.  
+
+![error fixed](https://github.com/nikkh/maug3010/blob/master/images/build-error-fixed summary.jpg)
+
 
 
 [[home | .]]
