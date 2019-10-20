@@ -17,7 +17,7 @@ with
 
 ` Assert.AreNotEqual("Index", actual: model.DoTest());`
 
-![Edit Unit Tests](https://github.com/nikkh/maug3010/blob/master/images/build-error-edit-code-create-error)
+![Edit Unit Tests](https://github.com/nikkh/maug3010/blob/master/images/build-error-edit-code-create-error.jpg)
 
 Then click commit.  Accept the default values on the confirm commit dialog that is displayed.  This commit will kick off a build. Navigate to your pipeline and you will see the build in progress:
 
