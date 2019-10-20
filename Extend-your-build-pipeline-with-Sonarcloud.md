@@ -13,7 +13,7 @@ When I registered I got a permissions error, but when I refreshed the screen I n
 
 Click the + sign to the left of the account icon (in this case its the green square in the top right of the screen). From the menu that appears click 'create new organisation'. Enter a key (e.g. maugtest) and click continue.  On the next screen select the free plan:
 
-![create sonarcloud organisation] (https://github.com/nikkh/maug3010/blob/master/images/create-sonarcloud-organisation.jpg)
+![create sonarcloud organisation](https://github.com/nikkh/maug3010/blob/master/images/create-sonarcloud-organisation.jpg)
 
 Click on the account icon .  Choose 'my account' -> security -> enter a token name (maug-devops?) and generate:
 
