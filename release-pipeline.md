@@ -1,0 +1,1 @@
+![release pipeline](https://github.com/nikkh/maug3010/blob/master/images/release-pipeline.jpg)
