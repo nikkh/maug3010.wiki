@@ -11,11 +11,11 @@ Quite a lot actually:
 * A Commit to place the Sample Application and IAC in the Git repository in Azure Repos
 * A build and a release
 
-The initial commit triggered the [[Build Pipeline to create a build | build-pipeline]]. When the build completed, it triggered the [[Release Pipeline to create a Release | release-pipeline]].  Take a look at those links shortly.
+The initial commit triggered the [[Build Pipeline | build-pipeline]] to create a build. When the build completed, it triggered the [[Release Pipeline | release-pipeline]] to create a Release.  Take a look at those links shortly.
 
-The build process idempotently creates and Azure Container Registry (ACR).  It then builds and tests the application, builds a docker image and pushes it to ACR.
+The build process idempotently creates an Azure Container Registry (ACR).  It then builds and tests the application, builds a docker image and pushes it to ACR.
 
-The release process idempotently creates an Azure App Service, deploys the application by pulling the image from the ACR and deploying it to the App Service. It then runs Selenium UI Tests on the deployed application. The application is being monitored by Application Insights.
+The release process idempotently creates an Azure App Service, deploys the application by pulling the image from the ACR and deploying it to the App Service. It then runs Selenium UI Tests on the deployed application. The application is being monitored Application Insights.
 
 At this point, you have a DevOps project with CI/CD pipelines (including example unit and functional tests).  There is a summary page in Azure: 
 
