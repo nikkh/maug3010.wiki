@@ -52,7 +52,7 @@ Your selections will be validated.  If validation is successful, an Azure Deploy
 
 ![deployment overview](https://github.com/nikkh/maug3010/blob/master/images/deployment-overview.jpg)
 
-You can wait until the deployment completes (5 minutes or so) or [[return to your deployment later | return-deployment-later]].
+You can wait until the deployment completes (5 minutes or so) or [[return to your deployment later | Return-to-your-deployment-later].
 
 Once the deployment completes you should see confirmation:
 
