@@ -1,6 +1,6 @@
 # Midlands Azure User Group #5 - DevOps Special
 
-This site will help attendees of the Midlands Azure User Group to get started with Azure DevOps. During the session we will take a look at [Azure DevOps Projects](https://azure.microsoft.com/en-us/features/devops-projects/).  With DevOps Projects, start running your application on any Azure service in just three steps — simply select an application language, a runtime, and an Azure service.
+This site will help attendees of the Midlands Azure User Group to get started with Azure DevOps. During the session we will take a look at [Azure DevOps Projects](https://azure.microsoft.com/en-us/features/devops-projects/).  With DevOps Projects, you can start running your application on any Azure service in just three steps — simply select an application language, a runtime, and an Azure service.
 
 If you don't already have access, you can do this by [[Creating a free 30-day Azure trial | Create-a-Free-Trial-subscription]]. 
 
